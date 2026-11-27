@@ -11,7 +11,6 @@ All notable changes to this project will be documented in this file.
 ### Released `vlm2vec-for-pyserini` v0.3.0 (PyPI package).
 - Supports `transformers>=5.22.2,<6`, so it can be installed alongside Pyserini. transformers 4.x is no longer supported.
 - `flash-attn` is now optional: install `vlm2vec-for-pyserini[flash]` to reproduce the published 2CR numbers exactly.
-- Phi-3-V, LLaVA-NeXT and ColPali backbones don't work with transformers 5 yet.
 
 
 ## ![bug-fix] 2026-01-11
