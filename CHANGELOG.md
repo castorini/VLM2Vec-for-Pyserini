@@ -9,11 +9,9 @@ All notable changes to this project will be documented in this file.
 ## ![new-release] 2026-11-26
 
 ### Released `vlm2vec-for-pyserini` v0.3.0 (PyPI package).
-- **transformers 5**: requires `transformers>=5.22.2,<6`, so the package installs alongside current Pyserini (`transformers>=5,<6`). transformers 4.x is no longer supported.
-- **Embeddings preserved**: VLM2Vec-V2.0 embeddings are bit-identical to v0.2.0 (transformers 4.51.3) on CPU, and GPU page embeddings for VLM2Vec-V2.0 and gme-Qwen2-VL-2B match Pyserini's prebuilt indexes (mean cosine ≥0.998); spot-checked 2CR scores on two ViDoRe datasets are within 0.004 of the published numbers.
-- **Ported backbones**: Qwen2-VL, Qwen2.5-VL, both token-selection variants, and the LamRA wrappers. Phi-3-V, LLaVA-NeXT and ColPali are not ported and don't load on transformers 5.
-- **Optional extras**: `flash-attn` and `decord` are no longer installed by default. Use `pip install "vlm2vec-for-pyserini[flash]"` to reproduce the published 2CR numbers exactly (without it the Qwen2-VL backbones use SDPA), and `[video]` for video inputs.
-- **Packaging**: backbones are imported lazily, so one backbone failing to import no longer breaks the whole package; `pytrec-eval` replaced by `pytrec-eval-terrier` (same `pytrec_eval` module, prebuilt wheels).
+- Supports `transformers>=5.22.2,<6`, so it can be installed alongside Pyserini. transformers 4.x is no longer supported.
+- `flash-attn` is now optional: install `vlm2vec-for-pyserini[flash]` to reproduce the published 2CR numbers exactly.
+- Phi-3-V, LLaVA-NeXT and ColPali backbones don't work with transformers 5 yet.
 
 
 ## ![bug-fix] 2026-01-11
