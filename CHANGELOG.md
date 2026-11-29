@@ -6,6 +6,13 @@ All notable changes to this project will be documented in this file.
 [new-feature]: https://img.shields.io/badge/NEW%20FEATURE-brightgreen
 [new-release]: https://img.shields.io/badge/NEW%20RELEASE-orange
 
+## ![new-release] 2026-11-26
+
+### Released `vlm2vec-for-pyserini` v0.3.0 (PyPI package).
+- Supports `transformers>=5.22.2,<6`, so it can be installed alongside Pyserini. transformers 4.x is no longer supported.
+- `flash-attn` is now optional: install `vlm2vec-for-pyserini[flash]` to reproduce the published 2CR numbers exactly.
+
+
 ## ![bug-fix] 2026-01-11
 
 ### Released v2.1.0.
